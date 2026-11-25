@@ -23,6 +23,7 @@ class Ir {
         void initialize();
         void update();
         void getActiveSensorsByInt();
+        void getTAS();
 };
 
 #endif
