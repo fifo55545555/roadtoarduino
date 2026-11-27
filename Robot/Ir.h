@@ -18,8 +18,10 @@ class Ir {
         int pinRO;
         bool ro;
 
+        int treshold;
+
     public:
-        Ir(int pinLO, int pinLI, int pinMM, int pinRI, int pinRO);
+        Ir(int LOpin, int LIpin, int MMpin, int RIpin, int ROpin, int treshold);
         void initialize();
         void update();
         void getActiveSensorsByInt();
