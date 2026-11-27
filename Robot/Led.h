@@ -9,9 +9,9 @@ class Led {
         int pinBlue;
         bool state;
 
-        int red;
-        int green;
-        int blue;
+        byte red;
+        byte green;
+        byte blue;
 
         bool blink;
         unsigned long toggleInterval;
@@ -19,7 +19,7 @@ class Led {
 
     public:
         Led(int ledPinRed, int ledPinGreen, int ledPinBlue)
-        void setColor(int redColor, int greenColor, int blueColor )
+        void setColor(byte redColor, byte greenColor, byte blueColor )
         void setState(bool ledState)
         void setBlink(unsigned long interval, bool blinkState)
 
