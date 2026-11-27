@@ -23,7 +23,7 @@ void initialize() {
     pinMode(pinBlue, OUTPUT); analogWrite(pinBlue, 0);
 }
 
-void Led::setColor(int redColor, int greenColor, int blueColor){
+void Led::setColor(byte redColor, byte greenColor, byte blueColor){
     red = redColor; green = greenColor; blue = blueColor;
 }
 
