@@ -24,8 +24,8 @@ class Ir {
         Ir(int LOpin, int LIpin, int MMpin, int RIpin, int ROpin, int treshold);
         void initialize();
         void update();
-        void getActiveSensorsByInt();
-        void getTAS();
+        int getActiveSensorsByInt();
+        int getTAS();
 };
 
 #endif
