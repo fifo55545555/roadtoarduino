@@ -9,23 +9,23 @@ class Led {
         int pinBlue;
         bool state;
 
-        byte red;
-        byte green;
-        byte blue;
+        int red;
+        int green;
+        int blue;
 
         bool blink;
         unsigned long toggleInterval;
         unsigned long lastToggletime;
 
     public:
-        Led(int ledPinRed, int ledPinGreen, int ledPinBlue)
-        void setColor(byte redColor, byte greenColor, byte blueColor )
-        void setState(bool ledState)
-        void setBlink(unsigned long interval, bool blinkState)
+        Led(int ledPinRed, int ledPinGreen, int ledPinBlue);
+        void setColor(int redColor, int greenColor, int blueColor );
+        void setState(bool ledState);
+        void setBlink(unsigned long interval, bool blinkState);
 
-        void initialize()
-        void toggle()
-        void update()
-}
+        void initialize();
+        void toggle();
+        void update();
+};
 
 #endif

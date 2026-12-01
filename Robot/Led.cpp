@@ -17,13 +17,13 @@ Led::Led(int ledPinRed, int ledPinGreen, int ledPinBlue) {
     lastToggletime = 0;
 }
 
-void initialize() {
+void Led::initialize() {
     pinMode(pinRed, OUTPUT); analogWrite(pinRed, 0);
     pinMode(pinGreen, OUTPUT); analogWrite(pinGreen, 0);
     pinMode(pinBlue, OUTPUT); analogWrite(pinBlue, 0);
 }
 
-void Led::setColor(byte redColor, byte greenColor, byte blueColor){
+void Led::setColor(int redColor, int greenColor, int blueColor){
     red = redColor; green = greenColor; blue = blueColor;
 }
 
@@ -37,16 +37,17 @@ void Led::setBlink(unsigned long interval, bool blinkState){
 }
 
 void Led::toggle() {
-    state = !state
+    state = !state;
 }
 
 // the state and colors are set however during the loop but led is lit only at the end
 void Led::update() {
-    unsigned long currentTime = milis();
+    unsigned long currentTime = millis();
 
     if(blink){
         if (currentTime - lastToggletime >= toggleInterval) {
-        toggle()
+        toggle();
+        lastToggletime = currentTime;
         }
     }
 
