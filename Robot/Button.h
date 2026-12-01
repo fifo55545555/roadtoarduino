@@ -6,14 +6,19 @@ class Button {
         int pin;
         bool state;
 
+        unsigned long pressCooldown;
+        unsigned long lastPress;
+
     public:
-        Button(int buttonPin);
+        Button(int buttonPin, unsigned long pressCooldown);
         void initialize();
         bool update();
 
+        void setCooldown(unsigned long newCooldown);
+
         void toggle();
         void setState(bool newState);
-        void getState();
+        bool getState();
 
 };
 
